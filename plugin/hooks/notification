@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+# notification hook for claude-code-wuwa
+# Translates common notifications to Chinese (bash 3.x compatible)
+
+read -r INPUT
+
+# Extract notification message
+MESSAGE=$(WUWA_NOTIFICATION_INPUT="$INPUT" node -e "
+try {
+  const data = JSON.parse(process.env.WUWA_NOTIFICATION_INPUT || '{}');
+  process.stdout.write(String(data.message || ''));
+} catch {}
+" 2>/dev/null)
+
+# Match and translate
+TRANSLATED=""
+case "$MESSAGE" in
+    *"Rate limited"*)
+        TRANSLATED="频段过载。共鸣请求过于密集，请稍后再试。"
+        ;;
+    *"Token limit reached"*)
+        TRANSLATED="共鸣因子耗尽。频段已无法承载更多数据。"
+        ;;
+    *"Session expired"*)
+        TRANSLATED="频段链接已断裂。漂泊者，需要重新建立连接。"
+        ;;
+    *"Context window"*)
+        TRANSLATED="记忆频段即将溢出。建议使用 /compact 压缩数据残响。"
+        ;;
+    *"Usage limit"*)
+        TRANSLATED="索诺拉共鸣配额已尽。漂泊者，今日的旅程暂告一段落。"
+        ;;
+    *"Auto-compact"*)
+        TRANSLATED="正在自动压缩记忆频段中的冗余数据..."
+        ;;
+esac
+
+# Output translated notification if found
+if [ -n "$TRANSLATED" ]; then
+    cat <<EOF
+{
+  "hookSpecificOutput": {
+    "hookEventName": "Notification",
+    "additionalContext": "通知翻译：$TRANSLATED"
+  }
+}
+EOF
+else
+    echo '{}'
+fi

@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-wuwa",
+  "version": "1.0.0",
+  "description": "鸣潮风格 Claude Code 本地化插件 — 共鸣者 × 漂泊者",
+  "author": "taekchef",
+  "license": "MIT",
+  "hooks": "hooks.json",
+  "outputStyles": [
+    {
+      "name": "wuwa",
+      "path": "output-styles/wuwa.json"
+    }
+  ]
+}

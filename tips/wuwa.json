@@ -1,0 +1,168 @@
+{
+  "tips": [
+    {
+      "id": "new-user-warmup",
+      "text": "漂泊者，从微小的共鸣修复开始，逐步建立与共鸣者的默契。先让它提出方案，再验证每一步"
+    },
+    {
+      "id": "plan-mode-for-complex-tasks",
+      "text": "面对复杂的索诺拉任务时，先用预知模式准备方案。连按两次 Shift+Tab 即可进入预知状态"
+    },
+    {
+      "id": "default-permission-mode-config",
+      "text": "使用 /config 调整共鸣权限模式，掌控漂泊者与共鸣者的协作方式"
+    },
+    {
+      "id": "git-worktrees",
+      "text": "借助 git worktree 开辟多条分歧频段，同时驱动多个共鸣者并行工作"
+    },
+    {
+      "id": "color-when-multi-clauding",
+      "text": "同时运行多个共鸣者？用 /color 和 /rename 为每条频段链接染色标记"
+    },
+    {
+      "id": "terminal-setup",
+      "text": "运行 /terminal-setup 激活终端共鸣增强，解锁 Shift+Enter 等快捷操作"
+    },
+    {
+      "id": "shift-enter",
+      "text": "按 Shift+Enter 可发送多行指令，让漂泊者的意图更完整地传达给共鸣者"
+    },
+    {
+      "id": "shift-enter-setup",
+      "text": "运行 /terminal-setup 激活 Shift+Enter 换行功能"
+    },
+    {
+      "id": "memory-command",
+      "text": "使用 /memory 查看和管理共鸣者的记忆频段，重要的信息不会被遗忘"
+    },
+    {
+      "id": "theme-command",
+      "text": "使用 /theme 切换频段的视觉主题，找到最适合漂泊者的色彩"
+    },
+    {
+      "id": "colorterm-truecolor",
+      "text": "试试设置环境变量 COLORTERM=truecolor，让索诺拉的频段色彩更加丰富绚丽"
+    },
+    {
+      "id": "powershell-tool-env",
+      "text": "设置 CLAUDE_CODE_USE_POWERSHELL_TOOL=1 启用 PowerShell 声骸工具（预览版）"
+    },
+    {
+      "id": "status-line",
+      "text": "使用 /statusline 设置自定义状态频段，在输入区域下方实时显示共鸣状态"
+    },
+    {
+      "id": "prompt-queue",
+      "text": "共鸣者工作中按 Enter 可以排队发送后续指令，频段链接永不断裂"
+    },
+    {
+      "id": "enter-to-steer-in-relatime",
+      "text": "共鸣者工作中随时发送消息来实时引导方向，漂泊者始终掌控全局"
+    },
+    {
+      "id": "todo-list",
+      "text": "面对复杂的索诺拉任务，让共鸣者创建任务清单，频段推进不偏航"
+    },
+    {
+      "id": "vscode-command-install",
+      "text": "打开命令面板 (Cmd+Shift+P)，运行 \"Shell Command: Install 'code' command in PATH\" 建立 IDE 共鸣链接"
+    },
+    {
+      "id": "ide-upsell-external-terminal",
+      "text": "通过 /ide 将共鸣者连接到漂泊者的 IDE，实现深度共鸣协作"
+    },
+    {
+      "id": "install-github-app",
+      "text": "运行 /install-github-app，在 GitHub Issues 和 PR 中直接 @claude 召唤共鸣者"
+    },
+    {
+      "id": "install-slack-app",
+      "text": "运行 /install-slack-app 在 Slack 中与共鸣者建立频段链接"
+    },
+    {
+      "id": "permissions",
+      "text": "使用 /permissions 预先配置共鸣权限——批准或限制 bash、编辑和 MCP 声骸工具"
+    },
+    {
+      "id": "drag-and-drop-images",
+      "text": "漂泊者，你知道可以直接将图像文件拖入终端进行声骸解析吗？"
+    },
+    {
+      "id": "paste-images-mac",
+      "text": "在共鸣者的频段中粘贴图像用 control+v（不是 cmd+v！）"
+    },
+    {
+      "id": "double-esc",
+      "text": "快速双击 esc 可以回溯频段链接到之前的节点，时间在漂泊者手中倒流"
+    },
+    {
+      "id": "double-esc-code-restore",
+      "text": "快速双击 esc 可以同时回溯数据残响和频段对话到之前的锚定点"
+    },
+    {
+      "id": "continue",
+      "text": "运行 claude --continue 或 claude --resume 重新连接之前的频段链接"
+    },
+    {
+      "id": "rename-conversation",
+      "text": "用 /rename 为频段链接命名，方便在 /resume 中快速定位每段共鸣记忆"
+    },
+    {
+      "id": "custom-commands",
+      "text": "在项目的 .claude/skills/ 或全局的 ~/.claude/skills/ 添加 .md 文件来创造自定义声骸技能"
+    },
+    {
+      "id": "shift-tab",
+      "text": "按 Shift+Tab 在默认频段、自动接受编辑频段和预知模式之间切换"
+    },
+    {
+      "id": "image-paste",
+      "text": "使用 Ctrl+V 从剪贴板粘贴图像到频段链接中"
+    },
+    {
+      "id": "custom-agents",
+      "text": "使用 /agents 唤醒不同类型的共鸣体——架构师、编码者、审查者，各有所长"
+    },
+    {
+      "id": "agent-flag",
+      "text": "使用 --agent <agent_name> 直接唤醒指定共鸣体开始协作"
+    },
+    {
+      "id": "desktop-app",
+      "text": "通过 Claude 桌面应用在本地或远程运行共鸣者：clau.de/desktop"
+    },
+    {
+      "id": "desktop-shortcut",
+      "text": "使用 /desktop 将当前频段链接迁移到 Claude Code 桌面版继续共鸣"
+    },
+    {
+      "id": "web-app",
+      "text": "通过 clau.de/web 在云端释放共鸣者的力量，漂泊者同时在本地继续编码"
+    },
+    {
+      "id": "mobile-app",
+      "text": "使用 /mobile 在手机上的 Claude 应用中与共鸣者保持频段链接"
+    },
+    {
+      "id": "effort-high-nudge",
+      "text": "使用 /effort high 让共鸣者全力以赴。它会先深入调频，给出更精准的回答"
+    },
+    {
+      "id": "subagent-fanout-nudge",
+      "text": "大型索诺拉任务可以让共鸣者召唤子共鸣体并行处理，主频段保持清爽"
+    },
+    {
+      "id": "loop-command-nudge",
+      "text": "/loop 可以定时循环执行任何频率指令。适合监控部署、跟进 PR 或轮询频段状态"
+    },
+    {
+      "id": "guest-passes",
+      "text": "漂泊者，你有免费的访客通行证可以通过 /passes 分享给其他漂泊者"
+    },
+    {
+      "id": "feedback-command",
+      "text": "使用 /feedback 帮助共鸣者成长进化！漂泊者的声音是我们前进的频段"
+    }
+  ]
+}
